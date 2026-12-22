@@ -21,6 +21,8 @@ classifying three rice leaf diseases: bacterial blight, blast and tungro.
 | ResNet50 | RMSProp | 49.5% |
 | InceptionResNetV2 | RMSProp | 98.2% |
 
+**Note:** As reported in the paper, ResNet50 performed poorly due to overfitting and feature-learning limitations on this dataset.
+
 ![Confusion matrix](Result%20images/rice_vgg/rice_vgg.png)
 
 ## How to run
