@@ -26,8 +26,8 @@ classifying three rice leaf diseases: bacterial blight, blast and tungro.
 ![Confusion matrix](Result%20images/rice_vgg/rice_vgg.png)
 
 ## How to run
-Open any notebook in `notebooks/` with Google Colab, set the dataset path,
-and run all cells.
+Open any notebook in `notebooks/` with Google Colab, set the dataset path, and run all cells.
+Set DATA_DIR at the top of each notebook to your dataset folder.
 
 ## Tools
 TensorFlow, Keras (ImageDataGenerator, VGG16 / ResNet50 / InceptionResNetV2),
